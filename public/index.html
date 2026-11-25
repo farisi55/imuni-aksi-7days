@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>7 Days Imuni Aksi Challenge — Gerakan Binar &amp; Imuni Aksi</title>
+  <meta name="description" content="Membangun keamanan emosional keluarga melalui mindful self-care dan pengelolaan emosi Bunda. 30 November – 6 Desember 2026 plus Pendampingan Expert." />
+
+  <!-- Google Fonts: Fredoka (Judul Ramah & Bulat) & Plus Jakarta Sans (Teks Bersih) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF6EE',
+            sunny: '#FDE368',
+            teal: {
+              deep: '#167D71',
+              bright: '#2BB3B1',
+            },
+            magenta: '#E5356B',
+            sunset: '#F3732B',
+            pastelpink: '#F4A9C1',
+            periwinkle: '#6786D8',
+            ink: '#1E293B',
+          },
+          fontFamily: {
+            display: ['"Fredoka"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 10px 30px -5px rgba(22, 125, 113, 0.09)',
+            card: '0 14px 36px -8px rgba(30, 41, 59, 0.08)',
+            pill: '0 6px 18px -3px rgba(229, 53, 107, 0.35)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Pengaturan tipografi dasar & tekstur latar belakang */
+    body {
+      background-color: #FAF6EE;
+      color: #1E293B;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-fredoka {
+      font-family: 'Fredoka', sans-serif;
+    }
+
+    /* Animasi mengambang lembut untuk elemen dekoratif organik */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(2deg); }
+    }
+
+    @keyframes floatReverse {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(8px) rotate(-2deg); }
+    }
+
+    @keyframes pulseGentle {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+
+    .animate-float-slow {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+
+    .animate-float-reverse {
+      animation: floatReverse 7s ease-in-out infinite;
+    }
+
+    .animate-pulse-gentle {
+      animation: pulseGentle 3.5s ease-in-out infinite;
+    }
+
+    /* Gaya scrollbar halus untuk navigasi tab hari di perangkat mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Efek garis bawah melengkung organik */
+    .hand-underline {
+      position: relative;
+      display: inline-block;
+    }
+
+    /* Transisi kartu kurikulum */
+    .day-card-enter {
+      animation: fadeSlideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#FDE368] selection:text-[#167D71]">
+
+  <!-- ===================================================================== -->
+  <!-- DEKORASI BLOB ORGANIK LATAR BELAKANG (TERINSPIRASI POSTER RESMI)      -->
+  <!-- ===================================================================== -->
+  <div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden" aria-hidden="true">
+    <!-- Blob Magenta kiri atas -->
+    <svg class="absolute -top-24 -left-24 w-80 h-80 md:w-[440px] md:h-[440px] opacity-20 animate-float-slow" viewBox="0 0 400 400" fill="none">
+      <path d="M294.5 64.5C344.2 103.8 386.6 164.1 376.4 221.6C366.2 279.1 303.4 333.8 238.9 357.1C174.4 380.4 108.2 372.3 63.3 331.4C18.4 290.5 -5.2 216.8 11.4 152.3C28 87.8 84.8 32.5 147.2 18.8C209.6 5.1 244.8 25.2 294.5 64.5Z" fill="#E5356B"/>
+    </svg>
+    <!-- Blob Bright Turquoise kanan atas -->
+    <svg class="absolute -top-16 -right-28 w-72 h-72 md:w-[420px] md:h-[420px] opacity-20 animate-float-reverse" viewBox="0 0 400 400" fill="none">
+      <path d="M332.8 92.6C369.5 144.3 383.6 213.8 356.8 269.6C330 325.4 262.3 367.5 194.2 374.2C126.1 380.9 57.6 352.2 26.7 299.1C-4.2 246 2.5 168.5 39.2 112.1C75.9 55.7 142.6 20.4 206.9 22.8C271.2 25.2 296.1 40.9 332.8 92.6Z" fill="#2BB3B1"/>
+    </svg>
+    <!-- Blob Periwinkle tengah kiri -->
+    <svg class="absolute top-[42%] -left-32 w-72 h-72 md:w-96 md:h-96 opacity-15" viewBox="0 0 400 400" fill="none">
+      <path d="M312 88C354 132 376 198 355 256C334 314 270 364 202 373C134 382 62 350 31 294C0 238 10 158 51 105C92 52 164 26 226 36C288 46 270 44 312 88Z" fill="#6786D8"/>
+    </svg>
+    <!-- Blob Sunny Yellow bawah kanan -->
+    <svg class="absolute bottom-10 -right-24 w-80 h-80 md:w-[450px] md:h-[450px] opacity-25" viewBox="0 0 400 400" fill="none">
+      <path d="M321 101C361 149 381 215 357 271C333 327 265 373 196 377C127 381 57 343 27 286C-3 229 7 153 48 101C89 49 161 21 224 29C287 37 281 53 321 101Z" fill="#FDE368"/>
+    </svg>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. HEADER STICKY & LOGO RESMI (GERAKAN BINAR & IMUNI AKSI)            -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-[#FAF6EE]/95 backdrop-blur-md border-b border-[#167D71]/10 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 sm:h-20 py-2.5">
+        
+        <!-- Logo Kolaborasi: Gerakan Binar & Imuni Aksi -->
+        <a href="#beranda" class="flex items-center gap-2 sm:gap-3 group focus:outline-none" aria-label="Beranda 7 Days Imuni Aksi Challenge">
+          <!-- Logo Resmi: GERAKAN BINAR -->
+          <div class="flex items-center justify-center bg-white px-3 py-1.5 rounded-2xl shadow-sm border border-[#FDE368]/80 group-hover:scale-105 transition-transform">
+            <img
+              src="/assets/images/logo-gerakan-binar.webp" data-asset="binar"
+              alt="Logo Gerakan Binar"
+              class="h-10 sm:h-12 w-auto object-contain"
+              onerror="this.onerror=null;this.src='https://placehold.co/120x60/FFFFFF/1E293B?text=GERAKAN+BINAR';"
+            />
+          </div>
+
+          <span class="text-[#167D71]/40 font-bold text-sm hidden xs:inline">×</span>
+
+          <!-- Logo Resmi: IMUNI AKSI -->
+          <div class="flex items-center justify-center bg-white px-3 py-1.5 rounded-2xl shadow-sm border border-[#6786D8]/30 group-hover:scale-105 transition-transform">
+            <img
+              src="/assets/images/logo-imuni-aksi.webp" data-asset="imuni"
+              alt="Logo Imuni Aksi"
+              class="h-10 sm:h-12 w-auto object-contain"
+              onerror="this.onerror=null;this.src='https://placehold.co/120x60/FFFFFF/1E3A8A?text=Imuni+Aksi';"
+            />
+          </div>
+        </a>
+
+        <!-- Navigasi Desktop -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700" aria-label="Navigasi Utama">
+          <a href="#tentang" class="hover:text-[#167D71] transition-colors py-1">Tentang Program</a>
+          <a href="#expert" class="hover:text-[#167D71] transition-colors py-1">Pendampingan Expert</a>
+          <a href="#kurikulum" class="hover:text-[#167D71] transition-colors py-1">Kurikulum 7 Hari</a>
+          <a href="#ringkasan" class="hover:text-[#167D71] transition-colors py-1">Ringkasan</a>
+          <a href="#investasi" class="hover:text-[#167D71] transition-colors py-1">Investasi &amp; Daftar</a>
+        </nav>
+
+        <!-- Tombol CTA Kanan Atas & Tombol Menu Mobile -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <a
+            href="https://bit.ly/7daysimuniaksi"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 bg-[#E5356B] hover:bg-[#cc275a] active:scale-95 text-white font-fredoka font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 sm:py-3 rounded-full shadow-pill transition-all"
+          >
+            <span>Daftar Sekarang</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+
+          <!-- Mobile Hamburger Button -->
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            class="lg:hidden p-2.5 rounded-xl bg-white border border-slate-200 text-[#167D71] hover:bg-[#FDE368]/30 focus:outline-none"
+            aria-label="Buka Menu Navigasi"
+            aria-expanded="false"
+          >
+            <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+            <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer Menu -->
+      <div id="mobileMenuDrawer" class="hidden lg:hidden pb-4 pt-2 border-t border-[#167D71]/10">
+        <div class="flex flex-col gap-1.5 text-sm font-semibold text-slate-700">
+          <a href="#tentang" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-[#167D71]/10 hover:text-[#167D71]">Tentang Program</a>
+          <a href="#expert" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-[#167D71]/10 hover:text-[#167D71]">Pendampingan Expert (2 Sesi Zoom)</a>
+          <a href="#kurikulum" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-[#167D71]/10 hover:text-[#167D71]">Kurikulum Lengkap 7 Hari</a>
+          <a href="#ringkasan" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-[#167D71]/10 hover:text-[#167D71]">Tabel Ringkasan 7 Hari</a>
+          <a href="#investasi" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-[#167D71]/10 hover:text-[#167D71]">Investasi &amp; Pendaftaran</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="beranda">
+    <!-- ===================================================================== -->
+    <!-- 3. HERO SECTION                                                       -->
+    <!-- ===================================================================== -->
+    <section class="relative pt-8 pb-16 sm:pt-12 sm:pb-24 lg:pt-16 lg:pb-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Kolom Kiri: Copywriting Utama & CTA -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <!-- Badge Atas -->
+            <div class="inline-flex items-center gap-2 bg-[#E5356B] text-white font-fredoka font-semibold text-xs sm:text-sm px-4 py-1.5 rounded-full shadow-sm mb-5">
+              <span>✨ Imuni Aksi 2026 • Kolaborasi Gerakan Binar &amp; Imuni Aksi</span>
+            </div>
+
+            <!-- Judul Utama -->
+            <h1 class="font-fredoka text-4xl sm:text-5xl lg:text-[3.5rem] font-bold leading-[1.12] tracking-tight text-[#167D71]">
+              <span class="inline-block text-[#167D71]">7 Days Imuni Aksi</span>
+              <span class="block text-[#E5356B] mt-1">Challenge</span>
+            </h1>
+
+            <!-- Sub-badge "plus Pendampingan Expert" -->
+            <div class="mt-4 inline-flex items-center gap-2 bg-[#FDE368] text-[#1E293B] font-fredoka font-bold text-base sm:text-lg px-5 py-2 rounded-2xl shadow-sm border-2 border-white transform -rotate-1">
+              <span>🎓 plus Pendampingan Expert</span>
+            </div>
+
+            <!-- Tagline dengan aksen hati -->
+            <div class="mt-5 flex items-center justify-center lg:justify-start gap-2">
+              <p class="font-fredoka text-xl sm:text-2xl font-semibold text-[#1E293B]">
+                “Dari Keluarga Aman Menuju Lingkungan Bebas Bullying”
+              </p>
+              <svg class="w-7 h-7 text-[#E5356B] shrink-0 hidden sm:block animate-pulse-gentle" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+            </div>
+
+            <!-- Subjudul -->
+            <p class="mt-4 text-base sm:text-lg text-slate-700 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+              Membangun keamanan emosional keluarga melalui <strong class="text-[#167D71] font-semibold">mindful self-care</strong> dan <strong class="text-[#167D71] font-semibold">pengelolaan emosi Bunda</strong> dalam praktik harian yang hangat dan terstruktur.
+            </p>
+
+            <!-- Info Chip Periode Challenge (Sunset Orange #F3732B) -->
+            <div class="mt-6 flex flex-wrap items-center justify-center lg:justify-start gap-3">
+              <div class="inline-flex items-center gap-2.5 bg-[#F3732B] text-white px-4 sm:px-5 py-2.5 rounded-2xl shadow-md">
+                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" />
+                </svg>
+                <span class="font-fredoka font-semibold text-sm sm:text-base">
+                  Periode Challenge: 30 November – 6 Desember 2026
+                </span>
+              </div>
+
+              <div class="inline-flex items-center gap-2 bg-white text-[#167D71] border border-[#167D71]/20 px-4 py-2.5 rounded-2xl text-sm font-bold shadow-sm">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#2BB3B1] animate-ping"></span>
+                <span>Early Bird Rp20.000 s.d. 29 Nov</span>
+              </div>
+            </div>
+
+            <!-- Dua Tombol CTA Utama -->
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3.5 sm:gap-4">
+              <!-- CTA 1: Magenta -->
+              <a
+                href="https://bit.ly/7daysimuniaksi"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2.5 bg-[#E5356B] hover:bg-[#cc275a] active:scale-[0.98] text-white font-fredoka font-semibold text-base sm:text-lg px-7 py-4 rounded-2xl shadow-pill transition-all"
+              >
+                <span>Daftar &amp; Dapatkan Paket Jurnal</span>
+                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+
+              <!-- CTA 2: Teal / WhatsApp Bunda Neli -->
+              <a
+                href="https://wa.me/6281342705774?text=Halo%20Bunda%20Neli,%20saya%20ingin%20bertanya%20tentang%207%20Days%20Imuni%20Aksi%20Challenge"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2.5 bg-[#167D71] hover:bg-[#11645a] active:scale-[0.98] text-white font-fredoka font-semibold text-base sm:text-lg px-6 py-4 rounded-2xl shadow-md transition-all"
+              >
+                <!-- Ikon WhatsApp SVG -->
+                <svg class="w-5 h-5 shrink-0 fill-current" viewBox="0 0 24 24">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.978-1.418A9.955 9.955 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+                </svg>
+                <span>Tanya Bunda Neli via WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Visual Ilustrasi Mockup Program & Paket Jurnal -->
+          <div class="lg:col-span-5">
+            <div class="relative mx-auto max-w-md lg:max-w-none">
+              <!-- Latar kartu organik bertumpuk -->
+              <div class="absolute -inset-3 bg-gradient-to-br from-[#FDE368] via-[#F4A9C1]/60 to-[#2BB3B1]/50 rounded-[2.25rem] rotate-2 blur-[1px]"></div>
+              
+              <div class="relative bg-white/95 backdrop-blur-sm rounded-[2rem] p-6 sm:p-7 shadow-card border-2 border-white">
+                <!-- Header Mockup -->
+                <div class="flex items-center justify-between gap-2 pb-4 border-b border-slate-100">
+                  <div>
+                    <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#E5356B] bg-[#F4A9C1]/30 px-2.5 py-0.5 rounded-full">
+                      Program Terpandu
+                    </span>
+                    <h2 class="font-fredoka text-lg sm:text-xl font-bold text-[#167D71] mt-1">
+                      7 Days Imuni Challenge
+                    </h2>
+                  </div>
+                  <div class="bg-[#FDE368] text-[#1E293B] font-fredoka font-bold text-xs px-3 py-1.5 rounded-xl text-center leading-tight">
+                    + 7 Days<br/>Habituation
+                  </div>
+                </div>
+
+                <!-- Preview Paket Jurnal & Printable Booklet (Terinspirasi Poster) -->
+                <div class="mt-5 grid grid-cols-12 gap-4 items-center bg-[#FAF6EE] p-4 rounded-2xl border border-[#F4A9C1]/40">
+                  <!-- Sampul & Isi Paket Jurnal Imuni Aksi -->
+                  <div class="col-span-5">
+                    <button
+                      type="button"
+                      onclick="openImageLightbox(ASSETS.journal, 'Paket Jurnal & Printable — 7 Days Imuni Challenge')"
+                      class="group relative block w-full text-left focus:outline-none"
+                      title="Klik untuk memperbesar gambar Paket Jurnal"
+                    >
+                      <img
+                        src="/assets/images/paket-jurnal-imuni-aksi.webp" data-asset="journal"
+                        alt="Paket Jurnal dan Printable 7 Days Imuni Challenge"
+                        class="w-full h-auto rounded-xl shadow-md border border-pink-100 object-cover group-hover:scale-[1.03] transition-transform"
+                        onerror="this.onerror=null;this.src='https://placehold.co/320x420/FAF6EE/167D71?text=Journal+Imuni+Aksi';"
+                      />
+                      <span class="mt-1.5 inline-flex items-center gap-1 text-[10px] font-fredoka font-semibold text-[#167D71] group-hover:text-[#E5356B] transition-colors">
+                        <span>🔍 Klik perbesar</span>
+                      </span>
+                    </button>
+                  </div>
+
+                  <!-- Keterangan Paket Jurnal -->
+                  <div class="col-span-7">
+                    <span class="inline-block bg-[#E5356B] text-white text-[11px] font-fredoka font-semibold px-2.5 py-0.5 rounded-full">
+                      Bonus Eksklusif Peserta
+                    </span>
+                    <h3 class="font-fredoka text-base font-bold text-[#1E293B] mt-1.5 leading-snug">
+                      Paket Jurnal &amp; Printable 7 Hari
+                    </h3>
+                    <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                      Dilengkapi 7 lembar kerja refleksi, tracker emosi, kartu STOP &amp; grounding, hingga komitmen keluarga.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Sorotan 2 Sesi Zoom Expert -->
+                <div class="mt-4 space-y-2.5">
+                  <p class="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-[#E5356B]"></span>
+                    <span>2 Sesi Live Zoom Pendampingan Expert:</span>
+                  </p>
+
+                  <a href="#expert" class="flex items-center justify-between bg-[#F3732B]/10 hover:bg-[#F3732B]/20 border border-[#F3732B]/30 px-3.5 py-2.5 rounded-xl transition-colors">
+                    <div class="flex items-center gap-2.5">
+                      <span class="w-8 h-8 rounded-lg bg-[#F3732B] text-white font-fredoka font-bold text-xs flex items-center justify-center shrink-0">H-2</span>
+                      <div>
+                        <p class="font-fredoka font-bold text-xs sm:text-sm text-[#1E293B]">NAME • Elis Yulia, M.Psi., Psikolog</p>
+                        <p class="text-[11px] text-slate-600">Selasa, 01 Des 2026 • 19.00 WIB</p>
+                      </div>
+                    </div>
+                    <span class="text-[#F3732B] font-bold text-xs">Zoom →</span>
+                  </a>
+
+                  <a href="#expert" class="flex items-center justify-between bg-[#6786D8]/10 hover:bg-[#6786D8]/20 border border-[#6786D8]/30 px-3.5 py-2.5 rounded-xl transition-colors">
+                    <div class="flex items-center gap-2.5">
+                      <span class="w-8 h-8 rounded-lg bg-[#6786D8] text-white font-fredoka font-bold text-xs flex items-center justify-center shrink-0">H-3</span>
+                      <div>
+                        <p class="font-fredoka font-bold text-xs sm:text-sm text-[#1E293B]">BREATHE • Sendi Kenia Savitri</p>
+                        <p class="text-[11px] text-slate-600">Rabu, 02 Des 2026 • 19.00 WIB</p>
+                      </div>
+                    </div>
+                    <span class="text-[#6786D8] font-bold text-xs">Zoom →</span>
+                  </a>
+                </div>
+
+                <!-- Mini Badges 7 Tema -->
+                <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap justify-between gap-1 text-[10px] font-fredoka font-bold">
+                  <span class="px-2 py-1 rounded-lg bg-[#2BB3B1]/15 text-[#167D71]">1. PAUSE</span>
+                  <span class="px-2 py-1 rounded-lg bg-[#F3732B]/15 text-[#F3732B]">2. NAME</span>
+                  <span class="px-2 py-1 rounded-lg bg-[#6786D8]/15 text-[#6786D8]">3. BREATHE</span>
+                  <span class="px-2 py-1 rounded-lg bg-[#E5356B]/15 text-[#E5356B]">4. GROUND</span>
+                  <span class="px-2 py-1 rounded-lg bg-[#FDE368]/60 text-slate-800">5. SPEAK</span>
+                  <span class="px-2 py-1 rounded-lg bg-[#6786D8]/15 text-[#6786D8]">6. LISTEN</span>
+                  <span class="px-2 py-1 rounded-lg bg-[#2BB3B1]/15 text-[#167D71]">7. CONNECT</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. SEKSI TENTANG PROGRAM & 2 FASE PERJALANAN                          -->
+    <!-- ===================================================================== -->
+    <section id="tentang" class="py-14 sm:py-20 bg-white/75 border-y border-[#167D71]/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Heading Seksi -->
+        <div class="text-center max-w-3xl mx-auto">
+          <span class="inline-block bg-[#2BB3B1]/15 text-[#167D71] font-fredoka font-semibold text-xs sm:text-sm px-4 py-1.5 rounded-full">
+            Tentang Program
+          </span>
+          <h2 class="font-fredoka text-3xl sm:text-4xl font-bold text-[#167D71] mt-3">
+            Dua Fase Perjalanan Menuju Keluarga Aman Secara Emosional
+          </h2>
+          <p class="text-slate-600 mt-3 text-base sm:text-lg leading-relaxed">
+            Program ini dirancang bertahap agar Bunda tidak sekadar memahami teori, tetapi benar-benar merasakan perubahan nyata dalam keseharian bersama ananda.
+          </p>
+        </div>
+
+        <!-- 2 Kartu Fase Perjalanan -->
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          
+          <!-- Fase 1: 7 Days Imuni Challenge plus Pendampingan Expert (Teal #167D71) -->
+          <div class="relative bg-[#FAF6EE] rounded-3xl p-7 sm:p-8 border-2 border-[#167D71]/25 shadow-soft hover:-translate-y-1 transition-transform">
+            <div class="flex items-start justify-between gap-4">
+              <div class="w-14 h-14 rounded-2xl bg-[#167D71] text-white flex items-center justify-center shrink-0 shadow-md">
+                <!-- Ikon Kalender 7 Hari -->
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" />
+                </svg>
+              </div>
+              <span class="bg-[#167D71] text-white font-fredoka font-semibold text-xs px-3.5 py-1.5 rounded-full">
+                Fase 1 • 30 Nov – 6 Des 2026
+              </span>
+            </div>
+
+            <h3 class="font-fredoka text-2xl font-bold text-[#167D71] mt-5">
+              7 Days Imuni Challenge <span class="text-[#2BB3B1]">plus Pendampingan Expert</span>
+            </h3>
+            <p class="mt-3 text-slate-700 text-base leading-relaxed">
+              Praktik 7 hari untuk menerapkan keterampilan pengelolaan diri dan emosi dalam kehidupan sehari-hari.
+            </p>
+
+            <div class="mt-5 pt-4 border-t border-[#167D71]/15 flex flex-wrap gap-2 text-xs font-semibold text-[#167D71]">
+              <span class="bg-white px-3 py-1.5 rounded-xl border border-[#167D71]/15">✓ Materi &amp; Tantangan Harian</span>
+              <span class="bg-white px-3 py-1.5 rounded-xl border border-[#167D71]/15">✓ 2 Sesi Live Zoom Expert</span>
+            </div>
+          </div>
+
+          <!-- Fase 2: 7 Days Habituation (Magenta #E5356B) -->
+          <div class="relative bg-[#FAF6EE] rounded-3xl p-7 sm:p-8 border-2 border-[#E5356B]/25 shadow-soft hover:-translate-y-1 transition-transform">
+            <div class="flex items-start justify-between gap-4">
+              <div class="w-14 h-14 rounded-2xl bg-[#E5356B] text-white flex items-center justify-center shrink-0 shadow-md">
+                <!-- Ikon Checklist Pembiasaan -->
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+              </div>
+              <span class="bg-[#E5356B] text-white font-fredoka font-semibold text-xs px-3.5 py-1.5 rounded-full">
+                Fase 2 • Habituasi Mandiri
+              </span>
+            </div>
+
+            <h3 class="font-fredoka text-2xl font-bold text-[#E5356B] mt-5">
+              7 Days Habituation
+            </h3>
+            <p class="mt-3 text-slate-700 text-base leading-relaxed">
+              Melanjutkan praktik pilihan selama 7 hari untuk membangun kebiasaan yang konsisten di kehidupan sehari-hari.
+            </p>
+
+            <div class="mt-5 pt-4 border-t border-[#E5356B]/15 flex flex-wrap gap-2 text-xs font-semibold text-[#E5356B]">
+              <span class="bg-white px-3 py-1.5 rounded-xl border border-[#E5356B]/15">✓ Personal Action Plan</span>
+              <span class="bg-white px-3 py-1.5 rounded-xl border border-[#E5356B]/15">✓ Konsistensi Kebiasaan Positif</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Banner Highlight Bonus Paket Jurnal & Printable -->
+        <div class="mt-8 bg-gradient-to-r from-[#FDE368] via-[#FDE368]/90 to-[#F4A9C1]/60 rounded-3xl p-6 sm:p-8 border-2 border-white shadow-card flex flex-col lg:flex-row items-center justify-between gap-6">
+          <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-4">
+            <div class="w-16 h-16 rounded-2xl bg-[#E5356B] text-white flex items-center justify-center shrink-0 shadow-md">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+              </svg>
+            </div>
+            <div>
+              <span class="inline-block bg-white text-[#E5356B] font-fredoka font-bold text-xs px-3 py-1 rounded-full mb-1.5">
+                🎁 Bonus Lengkap untuk Semua Peserta
+              </span>
+              <h3 class="font-fredoka text-xl sm:text-2xl font-bold text-[#1E293B]">
+                Dapatkan Paket Jurnal &amp; Printable lengkap untuk menemani perjalanan 7 harimu!
+              </h3>
+              <p class="text-sm sm:text-base text-slate-700 mt-1">
+                Mencakup 7 lembar kerja &amp; tracker harian: <em>Self-Awareness Journal, Emotion Tracker, Breath Practice Tracker, STOP &amp; Grounding Card, Assertive Communication Worksheet, Active Listening Checklist,</em> dan <em>Family Emotional Safety Commitment</em>.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="#kurikulum"
+            class="shrink-0 inline-flex items-center gap-2 bg-[#167D71] hover:bg-[#11645a] text-white font-fredoka font-semibold text-sm sm:text-base px-6 py-3.5 rounded-2xl shadow-md transition-all"
+          >
+            <span>Lihat Isi 7 Hari</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3" />
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. SEKSI PENDAMPINGAN EXPERT (2 SESI LIVE VIA ZOOM)                   -->
+    <!-- ===================================================================== -->
+    <section id="expert" class="py-16 sm:py-24 relative">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Heading -->
+        <div class="text-center max-w-3xl mx-auto">
+          <div class="inline-flex items-center gap-2 bg-[#E5356B] text-white font-fredoka font-semibold text-xs sm:text-sm px-4 py-1.5 rounded-full shadow-sm">
+            <span>📢 Pendampingan Expert • 2 Sesi Live via Zoom</span>
+          </div>
+          <h2 class="font-fredoka text-3xl sm:text-4xl font-bold text-[#167D71] mt-3">
+            Belajar &amp; Berdiskusi Langsung Bersama Para Praktisi
+          </h2>
+          <p class="text-slate-600 mt-3 text-base sm:text-lg">
+            Selain tantangan harian mandiri, Bunda mendapatkan pendampingan intensif pada <strong>Hari ke-2 (NAME)</strong> dan <strong>Hari ke-3 (BREATHE)</strong> secara langsung melalui Zoom.
+          </p>
+        </div>
+
+        <!-- Grid 2 Kartu Sesi Expert -->
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+          
+          <!-- =============================================================== -->
+          <!-- SESI 1 — HARI 2: NAME (Partner: NEXPLUS)                        -->
+          <!-- =============================================================== -->
+          <article class="bg-white rounded-[2rem] p-6 sm:p-8 shadow-card border-2 border-[#F3732B]/30 flex flex-col justify-between relative overflow-hidden">
+            <!-- Aksen sudut atas -->
+            <div class="absolute top-0 right-0 w-32 h-32 bg-[#F3732B]/10 rounded-bl-full pointer-events-none"></div>
+
+            <div>
+              <!-- Header Badge & Partner Logo NEXPLUS -->
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
+                <span class="inline-flex items-center gap-1.5 bg-[#E5356B] text-white font-fredoka font-semibold text-xs px-3.5 py-1.5 rounded-full">
+                  <span>Pendampingan Expert • Sesi 1</span>
+                </span>
+
+                <!-- Custom SVG Partner Badge: NEXPLUS -->
+                <div class="inline-flex items-center gap-2 bg-[#FAF6EE] px-3 py-1.5 rounded-xl border border-slate-200" title="Partner: NEXPLUS">
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Partner:</span>
+                  <svg class="h-5 w-auto" viewBox="0 0 135 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Partner NEXPLUS">
+                    <!-- Ikon Plus Geometris Merah & Biru -->
+                    <path d="M11 4H17V11H24V17H17V24H11V17H4V11H11V4Z" fill="#DC2626"/>
+                    <path d="M11 4H17V11H11V4Z" fill="#1D4ED8"/>
+                    <path d="M4 11H11V17H4V11Z" fill="#1D4ED8"/>
+                    <text x="30" y="20" fill="#1E3A8A" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16" letter-spacing="1.5">NEX<tspan fill="#DC2626">PLUS</tspan></text>
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Info Jadwal Zoom -->
+              <div class="mt-4 inline-flex flex-wrap items-center gap-2 sm:gap-3 bg-[#FAF6EE] border border-[#F3732B]/30 text-[#167D71] px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold">
+                <span class="inline-flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-[#F3732B]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" />
+                  </svg>
+                  Selasa, 01 Desember 2026
+                </span>
+                <span class="text-slate-300">|</span>
+                <span>19.00 WIB</span>
+                <span class="text-slate-300">|</span>
+                <span class="inline-flex items-center gap-1 text-[#E5356B]">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/>
+                  </svg>
+                  Via Zoom
+                </span>
+              </div>
+
+              <!-- Profil Narasumber 1 (Tanpa Ikon/Foto Orang) -->
+              <div class="mt-5 bg-[#FAF6EE]/80 rounded-2xl p-4 sm:p-5 border border-[#F3732B]/20">
+                <div class="inline-flex flex-wrap items-center gap-2 mb-2">
+                  <span class="font-fredoka font-bold text-xs sm:text-sm px-3 py-0.5 rounded-lg bg-[#F3732B] text-white">
+                    Hari 2: NAME
+                  </span>
+                  <span class="text-xs font-semibold text-[#E5356B] bg-[#F4A9C1]/35 px-2.5 py-0.5 rounded-lg">
+                    Memberi Nama Emosi
+                  </span>
+                </div>
+                <h3 class="font-fredoka text-xl sm:text-2xl font-bold text-[#167D71] leading-snug">
+                  Elis Yulia, M.Psi., Psikolog
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600 font-medium mt-1">
+                  Psikolog Klinis Anak, Kreator Boardgame Jejak Rasa
+                </p>
+              </div>
+
+              <!-- Flyer Resmi Sesi 1 (Pengganti Teks Materi Pembahasan) -->
+              <div class="mt-5 bg-[#FAF6EE] rounded-2xl p-3.5 sm:p-4 border border-[#F3732B]/25">
+                <div class="flex items-center justify-between gap-2 mb-2.5 px-1">
+                  <span class="font-fredoka font-bold text-xs sm:text-sm text-[#167D71]">
+                    📌 Poster &amp; Materi Pembahasan Sesi NAME
+                  </span>
+                  <button
+                    type="button"
+                    onclick="openImageLightbox(ASSETS.flyerElis, 'Pendampingan Expert Hari 2 (NAME) — Elis Yulia, M.Psi., Psikolog')"
+                    class="text-xs font-fredoka font-semibold text-[#F3732B] hover:underline"
+                  >
+                    🔍 Perbesar Flyer
+                  </button>
+                </div>
+                <button
+                  type="button"
+                  onclick="openImageLightbox(ASSETS.flyerElis, 'Pendampingan Expert Hari 2 (NAME) — Elis Yulia, M.Psi., Psikolog')"
+                  class="group block w-full overflow-hidden rounded-2xl focus:outline-none"
+                  aria-label="Perbesar Flyer Pendampingan Expert Elis Yulia"
+                >
+                  <img
+                    src="/assets/images/flyer-pendampingan-elis-yulia.jpg" data-asset="flyerElis"
+                    alt="Flyer Pendampingan Expert Hari 2 NAME — Elis Yulia, M.Psi., Psikolog"
+                    class="w-full h-auto rounded-2xl shadow-md object-contain group-hover:scale-[1.01] transition-transform"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x750/FAF6EE/167D71?text=Flyer+Elis+Yulia';"
+                  />
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-3 flex items-center justify-between text-xs text-slate-500">
+              <span>Termasuk rekaman &amp; lembar Emotion Tracker</span>
+              <button type="button" onclick="selectDayAndScroll(2)" class="font-fredoka font-bold text-[#F3732B] hover:underline">
+                Detail Kurikulum Hari 2 →
+              </button>
+            </div>
+          </article>
+
+          <!-- =============================================================== -->
+          <!-- SESI 2 — HARI 3: BREATHE (Partner: LA SAVORA)                   -->
+          <!-- =============================================================== -->
+          <article class="bg-white rounded-[2rem] p-6 sm:p-8 shadow-card border-2 border-[#6786D8]/30 flex flex-col justify-between relative overflow-hidden">
+            <!-- Aksen sudut atas -->
+            <div class="absolute top-0 right-0 w-32 h-32 bg-[#6786D8]/10 rounded-bl-full pointer-events-none"></div>
+
+            <div>
+              <!-- Header Badge & Partner Logo LA SAVORA -->
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
+                <span class="inline-flex items-center gap-1.5 bg-[#E5356B] text-white font-fredoka font-semibold text-xs px-3.5 py-1.5 rounded-full">
+                  <span>Pendampingan Expert • Sesi 2</span>
+                </span>
+
+                <!-- Custom SVG Partner Badge: LA SAVORA -->
+                <div class="inline-flex items-center gap-2 bg-[#FAF6EE] px-3 py-1.5 rounded-xl border border-slate-200" title="Partner: LA SAVORA">
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Partner:</span>
+                  <svg class="h-5 w-auto" viewBox="0 0 145 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Partner LA SAVORA">
+                    <circle cx="14" cy="14" r="11" stroke="#1E3A8A" stroke-width="1.8"/>
+                    <path d="M14 21C14 21 8 16.5 8 12C8 9.5 10 8 12 8C13.2 8 14 8.8 14 8.8C14 8.8 14.8 8 16 8C18 8 20 9.5 20 12C20 16.5 14 21 14 21Z" stroke="#1E3A8A" stroke-width="1.6" fill="none"/>
+                    <text x="31" y="19.5" fill="#1E3A8A" font-family="Georgia, serif" font-weight="700" font-size="14" letter-spacing="1.2">LA SAVORA</text>
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Info Jadwal Zoom -->
+              <div class="mt-4 inline-flex flex-wrap items-center gap-2 sm:gap-3 bg-[#FAF6EE] border border-[#6786D8]/30 text-[#167D71] px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold">
+                <span class="inline-flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-[#6786D8]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" />
+                  </svg>
+                  Rabu, 02 Desember 2026
+                </span>
+                <span class="text-slate-300">|</span>
+                <span>19.00 WIB</span>
+                <span class="text-slate-300">|</span>
+                <span class="inline-flex items-center gap-1 text-[#E5356B]">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/>
+                  </svg>
+                  Via Zoom
+                </span>
+              </div>
+
+              <!-- Profil Narasumber 2 (Tanpa Ikon/Foto Orang) -->
+              <div class="mt-5 bg-[#FAF6EE]/80 rounded-2xl p-4 sm:p-5 border border-[#6786D8]/20">
+                <div class="inline-flex flex-wrap items-center gap-2 mb-2">
+                  <span class="font-fredoka font-bold text-xs sm:text-sm px-3 py-0.5 rounded-lg bg-[#6786D8] text-white">
+                    Hari 3: BREATHE
+                  </span>
+                  <span class="text-xs font-semibold text-[#E5356B] bg-[#F4A9C1]/35 px-2.5 py-0.5 rounded-lg">
+                    Berhenti Sejenak / Breathe Before You React
+                  </span>
+                </div>
+                <h3 class="font-fredoka text-xl sm:text-2xl font-bold text-[#167D71] leading-snug">
+                  Sendi Kenia Savitri
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600 font-medium mt-1 leading-snug">
+                  Owner La Savora, Praktisi Talent Mapping, Community Development and Research Enthusiast
+                </p>
+              </div>
+
+              <!-- Flyer Resmi Sesi 2 (Pengganti Teks Materi Pembahasan) -->
+              <div class="mt-5 bg-[#FAF6EE] rounded-2xl p-3.5 sm:p-4 border border-[#6786D8]/25">
+                <div class="flex items-center justify-between gap-2 mb-2.5 px-1">
+                  <span class="font-fredoka font-bold text-xs sm:text-sm text-[#167D71]">
+                    📌 Poster &amp; Materi Pembahasan Sesi BREATHE
+                  </span>
+                  <button
+                    type="button"
+                    onclick="openImageLightbox(ASSETS.flyerSendi, 'Pendampingan Expert Hari 3 (BREATHE) — Sendi Kenia Savitri')"
+                    class="text-xs font-fredoka font-semibold text-[#6786D8] hover:underline"
+                  >
+                    🔍 Perbesar Flyer
+                  </button>
+                </div>
+                <button
+                  type="button"
+                  onclick="openImageLightbox(ASSETS.flyerSendi, 'Pendampingan Expert Hari 3 (BREATHE) — Sendi Kenia Savitri')"
+                  class="group block w-full overflow-hidden rounded-2xl focus:outline-none"
+                  aria-label="Perbesar Flyer Pendampingan Expert Sendi Kenia Savitri"
+                >
+                  <img
+                    src="/assets/images/flyer-pendampingan-sendi-kenia.jpg" data-asset="flyerSendi"
+                    alt="Flyer Pendampingan Expert Hari 3 BREATHE — Sendi Kenia Savitri"
+                    class="w-full h-auto rounded-2xl shadow-md object-contain group-hover:scale-[1.01] transition-transform"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x750/FAF6EE/167D71?text=Flyer+Sendi+Kenia';"
+                  />
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-3 flex items-center justify-between text-xs text-slate-500">
+              <span>Termasuk rekaman &amp; Breath Practice Tracker</span>
+              <button type="button" onclick="selectDayAndScroll(3)" class="font-fredoka font-bold text-[#6786D8] hover:underline">
+                Detail Kurikulum Hari 3 →
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. SEKSI KURIKULUM & AKTIVITAS LENGKAP 7 HARI (INTERAKTIF)            -->
+    <!-- ===================================================================== -->
+    <section id="kurikulum" class="py-16 sm:py-24 bg-white/80 border-y border-[#167D71]/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Heading Seksi -->
+        <div class="text-center max-w-3xl mx-auto">
+          <span class="inline-block bg-[#FDE368] text-[#1E293B] font-fredoka font-bold text-xs sm:text-sm px-4 py-1.5 rounded-full shadow-sm">
+            7 Hari Imuni Challenge, Ngapain Aja?
+          </span>
+          <h2 class="font-fredoka text-3xl sm:text-4xl font-bold text-[#167D71] mt-3">
+            Kurikulum &amp; Aktivitas Lengkap 7 Hari
+          </h2>
+          <p class="text-slate-600 mt-3 text-base sm:text-lg">
+            Pilih hari di bawah untuk melihat fokus pembelajaran, materi, aktivitas harian, output lembar kerja, dan outcome yang Bunda capai.
+          </p>
+        </div>
+
+        <!-- Kontrol Navigasi Tab Hari + Toggle Tampilkan Semua -->
+        <div class="mt-8 flex flex-col md:flex-row items-center justify-between gap-4 bg-[#FAF6EE] p-3 sm:p-4 rounded-3xl border border-[#167D71]/15">
+          <!-- Tab Tombol Hari 1 - 7 -->
+          <div id="dayTabsContainer" class="flex items-center gap-2 overflow-x-auto no-scrollbar w-full md:w-auto pb-1 md:pb-0" role="tablist" aria-label="Pilih Hari Challenge">
+            <!-- Diisi otomatis secara dinamis melalui JavaScript agar sinkron dengan data kurikulum -->
+          </div>
+
+          <!-- Tombol Toggle Tampilkan Semua 7 Hari -->
+          <button
+            id="toggleAllDaysBtn"
+            type="button"
+            class="shrink-0 w-full md:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-[#167D71] text-[#167D71] hover:text-white border-2 border-[#167D71] font-fredoka font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-2xl transition-all"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 0 1 6 3.75h2.25A2.25 2.25 0 0 1 10.5 6v2.25a2.25 2.25 0 0 1-2.25 2.25H6a2.25 2.25 0 0 1-2.25-2.25V6ZM3.75 15.75A2.25 2.25 0 0 1 6 13.5h2.25a2.25 2.25 0 0 1 2.25 2.25V18a2.25 2.25 0 0 1-2.25 2.25H6A2.25 2.25 0 0 1 3.75 18v-2.25ZM13.5 6a2.25 2.25 0 0 1 2.25-2.25H18A2.25 2.25 0 0 1 20.25 6v2.25A2.25 2.25 0 0 1 18 10.5h-2.25a2.25 2.25 0 0 1-2.25-2.25V6ZM13.5 15.75a2.25 2.25 0 0 1 2.25-2.25H18a2.25 2.25 0 0 1 2.25 2.25V18A2.25 2.25 0 0 1 18 20.25h-2.25A2.25 2.25 0 0 1 13.5 18v-2.25Z" />
+            </svg>
+            <span id="toggleAllDaysLabel">Tampilkan Semua 7 Hari</span>
+          </button>
+        </div>
+
+        <!-- Kontainer Tampilan Detail Kurikulum -->
+        <div id="curriculumContentContainer" class="mt-6 space-y-8">
+          <!-- Dirender dinamis oleh JavaScript -->
+        </div>
+
+        <!-- Navigasi Cepat Sebelumnya / Selanjutnya (Saat Mode Tab Tunggal) -->
+        <div id="dayPagerControls" class="mt-6 flex items-center justify-between gap-4">
+          <button
+            id="prevDayBtn"
+            type="button"
+            class="inline-flex items-center gap-2 bg-white hover:bg-[#FAF6EE] text-slate-700 font-fredoka font-semibold text-sm px-5 py-3 rounded-2xl border border-slate-200 shadow-sm disabled:opacity-40 disabled:pointer-events-none transition-all"
+          >
+            <span>← Hari Sebelumnya</span>
+          </button>
+          <span id="dayIndicatorText" class="text-xs sm:text-sm font-bold text-[#167D71]">
+            Hari 1 dari 7
+          </span>
+          <button
+            id="nextDayBtn"
+            type="button"
+            class="inline-flex items-center gap-2 bg-[#167D71] hover:bg-[#11645a] text-white font-fredoka font-semibold text-sm px-5 py-3 rounded-2xl shadow-sm disabled:opacity-40 disabled:pointer-events-none transition-all"
+          >
+            <span>Hari Berikutnya →</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. TABEL RINGKASAN PERJALANAN 7 HARI                                  -->
+    <!-- ===================================================================== -->
+    <section id="ringkasan" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto">
+          <span class="inline-block bg-[#6786D8]/15 text-[#6786D8] font-fredoka font-bold text-xs sm:text-sm px-4 py-1.5 rounded-full">
+            Peta Perjalanan Bunda
+          </span>
+          <h2 class="font-fredoka text-3xl sm:text-4xl font-bold text-[#167D71] mt-3">
+            Ringkasan Perjalanan 7 Hari
+          </h2>
+          <p class="text-slate-600 mt-2 text-sm sm:text-base">
+            Klik baris hari mana saja pada tabel di bawah untuk langsung membuka detail materi dan tantangannya.
+          </p>
+        </div>
+
+        <!-- Tabel Interaktif Responsif -->
+        <div class="mt-10 bg-white rounded-3xl shadow-card border-2 border-[#167D71]/15 overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[640px]">
+              <thead>
+                <tr class="bg-[#167D71] text-white font-fredoka text-sm sm:text-base">
+                  <th class="py-4 px-5 w-20 text-center">Hari</th>
+                  <th class="py-4 px-5 w-44">Tema</th>
+                  <th class="py-4 px-5">Output Utama</th>
+                  <th class="py-4 px-5">Outcome Utama</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 text-sm sm:text-base">
+                <tr onclick="selectDayAndScroll(1)" class="cursor-pointer hover:bg-[#2BB3B1]/10 transition-colors group">
+                  <td class="py-4 px-5 text-center font-fredoka font-bold text-[#2BB3B1] text-lg">1</td>
+                  <td class="py-4 px-5">
+                    <span class="inline-block font-fredoka font-bold px-3 py-1 rounded-xl bg-[#2BB3B1]/15 text-[#167D71] group-hover:bg-[#2BB3B1] group-hover:text-white transition-colors">
+                      PAUSE
+                    </span>
+                  </td>
+                  <td class="py-4 px-5 font-semibold text-slate-800">Self-Awareness Journal &amp; Self-Care Tracker</td>
+                  <td class="py-4 px-5 text-slate-600">Kesadaran diri dan kebutuhan perawatan diri meningkat</td>
+                </tr>
+
+                <tr onclick="selectDayAndScroll(2)" class="cursor-pointer hover:bg-[#F3732B]/10 transition-colors group">
+                  <td class="py-4 px-5 text-center font-fredoka font-bold text-[#F3732B] text-lg">2</td>
+                  <td class="py-4 px-5">
+                    <div class="flex flex-col items-start gap-1">
+                      <span class="inline-block font-fredoka font-bold px-3 py-1 rounded-xl bg-[#F3732B]/15 text-[#F3732B] group-hover:bg-[#F3732B] group-hover:text-white transition-colors">
+                        NAME
+                      </span>
+                      <span class="text-[10px] font-bold text-[#E5356B]">★ + Zoom Expert</span>
+                    </div>
+                  </td>
+                  <td class="py-4 px-5 font-semibold text-slate-800">Emotion Tracker &amp; Trigger List</td>
+                  <td class="py-4 px-5 text-slate-600">Kemampuan mengenali dan memvalidasi emosi meningkat</td>
+                </tr>
+
+                <tr onclick="selectDayAndScroll(3)" class="cursor-pointer hover:bg-[#6786D8]/10 transition-colors group">
+                  <td class="py-4 px-5 text-center font-fredoka font-bold text-[#6786D8] text-lg">3</td>
+                  <td class="py-4 px-5">
+                    <div class="flex flex-col items-start gap-1">
+                      <span class="inline-block font-fredoka font-bold px-3 py-1 rounded-xl bg-[#6786D8]/15 text-[#6786D8] group-hover:bg-[#6786D8] group-hover:text-white transition-colors">
+                        BREATHE
+                      </span>
+                      <span class="text-[10px] font-bold text-[#E5356B]">★ + Zoom Expert</span>
+                    </div>
+                  </td>
+                  <td class="py-4 px-5 font-semibold text-slate-800">Breath Practice Tracker</td>
+                  <td class="py-4 px-5 text-slate-600">Kemampuan mengambil jeda sebelum bereaksi meningkat</td>
+                </tr>
+
+                <tr onclick="selectDayAndScroll(4)" class="cursor-pointer hover:bg-[#E5356B]/10 transition-colors group">
+                  <td class="py-4 px-5 text-center font-fredoka font-bold text-[#E5356B] text-lg">4</td>
+                  <td class="py-4 px-5">
+                    <span class="inline-block font-fredoka font-bold px-3 py-1 rounded-xl bg-[#E5356B]/15 text-[#E5356B] group-hover:bg-[#E5356B] group-hover:text-white transition-colors">
+                      GROUND
+                    </span>
+                  </td>
+                  <td class="py-4 px-5 font-semibold text-slate-800">STOP &amp; Grounding Practice Card</td>
+                  <td class="py-4 px-5 text-slate-600">Kemampuan menggunakan teknik regulasi emosi meningkat</td>
+                </tr>
+
+                <tr onclick="selectDayAndScroll(5)" class="cursor-pointer hover:bg-[#FDE368]/30 transition-colors group">
+                  <td class="py-4 px-5 text-center font-fredoka font-bold text-amber-600 text-lg">5</td>
+                  <td class="py-4 px-5">
+                    <span class="inline-block font-fredoka font-bold px-3 py-1 rounded-xl bg-[#FDE368]/70 text-slate-900 group-hover:bg-[#FDE368] transition-colors">
+                      SPEAK
+                    </span>
+                  </td>
+                  <td class="py-4 px-5 font-semibold text-slate-800">Assertive Communication Worksheet</td>
+                  <td class="py-4 px-5 text-slate-600">Keterampilan komunikasi asertif meningkat</td>
+                </tr>
+
+                <tr onclick="selectDayAndScroll(6)" class="cursor-pointer hover:bg-[#6786D8]/10 transition-colors group">
+                  <td class="py-4 px-5 text-center font-fredoka font-bold text-[#6786D8] text-lg">6</td>
+                  <td class="py-4 px-5">
+                    <span class="inline-block font-fredoka font-bold px-3 py-1 rounded-xl bg-[#6786D8]/15 text-[#6786D8] group-hover:bg-[#6786D8] group-hover:text-white transition-colors">
+                      LISTEN
+                    </span>
+                  </td>
+                  <td class="py-4 px-5 font-semibold text-slate-800">Active Listening Checklist</td>
+                  <td class="py-4 px-5 text-slate-600">Keterampilan mendengarkan dan memvalidasi anak meningkat</td>
+                </tr>
+
+                <tr onclick="selectDayAndScroll(7)" class="cursor-pointer hover:bg-[#2BB3B1]/10 transition-colors group">
+                  <td class="py-4 px-5 text-center font-fredoka font-bold text-[#167D71] text-lg">7</td>
+                  <td class="py-4 px-5">
+                    <span class="inline-block font-fredoka font-bold px-3 py-1 rounded-xl bg-[#2BB3B1]/15 text-[#167D71] group-hover:bg-[#167D71] group-hover:text-white transition-colors">
+                      CONNECT
+                    </span>
+                  </td>
+                  <td class="py-4 px-5 font-semibold text-slate-800">Family Emotional Safety Commitment</td>
+                  <td class="py-4 px-5 text-slate-600">Komitmen membangun keluarga aman secara emosional terbentuk</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. SEKSI INVESTASI PROGRAM & PENDAFTARAN (ACTIVE LINKS)               -->
+    <!-- ===================================================================== -->
+    <section id="investasi" class="py-16 sm:py-24 bg-gradient-to-b from-white/80 to-[#FAF6EE] border-t border-[#167D71]/10">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Heading -->
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="inline-block bg-[#167D71] text-white font-fredoka font-semibold text-xs sm:text-sm px-5 py-1.5 rounded-full shadow-sm">
+            Investasi Program
+          </span>
+          <h2 class="font-fredoka text-3xl sm:text-4xl font-bold text-[#167D71] mt-3">
+            Mulai Perjalanan Keluarga Aman Bersama Kami
+          </h2>
+          <p class="text-slate-600 mt-3 text-base sm:text-lg">
+            Investasi terjangkau untuk 14 hari rangkaian program (7 Days Challenge + 7 Days Habituation), Paket Jurnal Printable, dan 2 Sesi Pendampingan Expert.
+          </p>
+        </div>
+
+        <!-- 2 Kartu Harga: Early Bird & Harga Normal -->
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+          
+          <!-- Kartu 1: Early Bird (Rp20.000) -->
+          <div class="relative bg-white rounded-[2rem] p-7 sm:p-8 border-4 border-[#E5356B] shadow-card flex flex-col justify-between">
+            <!-- Badge Sedang Berlangsung -->
+            <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#E5356B] text-white font-fredoka font-bold text-xs sm:text-sm px-4 py-1.5 rounded-full shadow-md whitespace-nowrap">
+              🔥 Sedang Berlangsung • Hemat 59%!
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between mt-2">
+                <div class="inline-flex items-center gap-2 bg-[#F4A9C1]/30 text-[#E5356B] font-fredoka font-bold px-3.5 py-1.5 rounded-xl text-sm">
+                  <span>🕊️ Early Bird</span>
+                </div>
+                <span class="text-xs font-bold text-slate-500 bg-[#FAF6EE] px-3 py-1 rounded-lg">
+                  25 – 29 November 2026
+                </span>
+              </div>
+
+              <div class="mt-5 flex items-baseline gap-2">
+                <span class="font-fredoka text-4xl sm:text-5xl font-bold text-[#E5356B]">Rp20.000</span>
+                <span class="text-sm text-slate-400 line-through font-semibold">Rp49.000</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-600 mt-2 font-medium">
+                Berlaku untuk pendaftaran periode <strong>25 – 29 November 2026</strong>.
+              </p>
+
+              <hr class="my-5 border-slate-100" />
+
+              <p class="font-fredoka font-bold text-sm text-[#167D71] mb-3">Fasilitas yang Bunda Dapatkan:</p>
+              <ul class="space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-[#2BB3B1]/20 text-[#167D71] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  <span><strong>7 Hari Panduan Challenge Terstruktur</strong> (PAUSE s.d. CONNECT)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-[#2BB3B1]/20 text-[#167D71] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  <span><strong>Paket Jurnal &amp; Printable Lengkap</strong> (7 Lembar Kerja &amp; Tracker)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-[#2BB3B1]/20 text-[#167D71] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  <span><strong>2 Sesi Live Pendampingan Expert via Zoom</strong> (NAME &amp; BREATHE)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-[#2BB3B1]/20 text-[#167D71] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  <span><strong>Panduan 7 Days Habituation</strong> untuk pembiasaan jangka panjang</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-7">
+              <a
+                href="https://bit.ly/7daysimuniaksi"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 bg-[#E5356B] hover:bg-[#cc275a] active:scale-[0.99] text-white font-fredoka font-bold text-base sm:text-lg px-6 py-4 rounded-2xl shadow-pill transition-all"
+              >
+                <span>Ambil Promo Early Bird</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Kartu 2: Harga Normal (Rp49.000) -->
+          <div class="bg-white/95 rounded-[2rem] p-7 sm:p-8 border-2 border-[#6786D8]/30 shadow-soft flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mt-2">
+                <div class="inline-flex items-center gap-2 bg-[#6786D8]/15 text-[#6786D8] font-fredoka font-bold px-3.5 py-1.5 rounded-xl text-sm">
+                  <span>🏷️ Harga Normal</span>
+                </div>
+                <span class="text-xs font-bold text-slate-500 bg-[#FAF6EE] px-3 py-1 rounded-lg">
+                  30 Nov – 30 Des 2026
+                </span>
+              </div>
+
+              <div class="mt-5 flex items-baseline gap-2">
+                <span class="font-fredoka text-4xl sm:text-5xl font-bold text-[#167D71]">Rp49.000</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-600 mt-2 font-medium">
+                Berlaku setelah periode Early Bird berakhir (<strong>30 November – 30 Desember 2026</strong>).
+              </p>
+
+              <hr class="my-5 border-slate-100" />
+
+              <p class="font-fredoka font-bold text-sm text-[#167D71] mb-3">Fasilitas Lengkap Termasuk:</p>
+              <ul class="space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-[#6786D8]/20 text-[#6786D8] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  <span><strong>7 Hari Panduan Challenge Terstruktur</strong> (PAUSE s.d. CONNECT)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-[#6786D8]/20 text-[#6786D8] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  <span><strong>Paket Jurnal &amp; Printable Lengkap</strong> (7 Lembar Kerja &amp; Tracker)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-[#6786D8]/20 text-[#6786D8] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  <span><strong>2 Sesi Live Pendampingan Expert via Zoom</strong> (NAME &amp; BREATHE)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-[#6786D8]/20 text-[#6786D8] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  <span><strong>Panduan 7 Days Habituation</strong> untuk pembiasaan jangka panjang</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-7">
+              <a
+                href="https://bit.ly/7daysimuniaksi"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 bg-[#167D71] hover:bg-[#11645a] active:scale-[0.99] text-white font-fredoka font-bold text-base sm:text-lg px-6 py-4 rounded-2xl shadow-md transition-all"
+              >
+                <span>Daftar Kelas Reguler</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ================================================================= -->
+        <!-- KOTAK LINK PEMBELIAN AKTIF & NARAHUBUNG BUNDA NELI                -->
+        <!-- ================================================================= -->
+        <div class="mt-10 bg-white rounded-[2rem] p-6 sm:p-8 shadow-card border-2 border-[#FDE368]">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            
+            <!-- Link Pendaftaran / Pembelian Aktif -->
+            <div class="lg:col-span-7 space-y-3">
+              <div class="inline-flex items-center gap-2 bg-[#FDE368] text-[#1E293B] font-fredoka font-bold text-xs px-3.5 py-1 rounded-full">
+                <span>🔗 Link Pendaftaran &amp; Pembelian Resmi</span>
+              </div>
+              <h3 class="font-fredoka text-2xl font-bold text-[#167D71]">
+                Klik Tautan Pendaftaran di Bawah Ini:
+              </h3>
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+                <a
+                  href="https://bit.ly/7daysimuniaksi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex-1 inline-flex items-center justify-center gap-2 bg-[#E5356B] hover:bg-[#cc275a] text-white font-fredoka font-bold text-sm sm:text-base px-5 py-4 rounded-2xl shadow-pill transition-all text-center break-all"
+                >
+                  <span>Daftar Sekarang — https://bit.ly/7daysimuniaksi</span>
+                  <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                  </svg>
+                </a>
+
+                <button
+                  type="button"
+                  onclick="copyTextToClipboard('https://bit.ly/7daysimuniaksi', 'Tautan pendaftaran berhasil disalin!')"
+                  class="inline-flex items-center justify-center gap-1.5 bg-[#FAF6EE] hover:bg-[#FDE368]/50 text-[#1E293B] font-fredoka font-semibold text-xs sm:text-sm px-4 py-3.5 rounded-2xl border border-slate-200 transition-colors"
+                  title="Salin link pendaftaran"
+                >
+                  <svg class="w-4 h-4 text-[#167D71]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.666 3.888A2.25 2.25 0 0 0 13.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 0 1-.75.75H9a.75.75 0 0 1-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 0 1-2.25 2.25H6.75A2.25 2.25 0 0 1 4.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 0 1 1.927-.184" />
+                  </svg>
+                  <span>Salin Link</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Kartu Narahubung Aktif: Bunda Neli (+6281342705774) -->
+            <div class="lg:col-span-5 bg-[#FAF6EE] rounded-2xl p-5 border-2 border-[#2BB3B1]/30">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-[#167D71] text-white flex items-center justify-center shrink-0 shadow-sm">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-[#E5356B]">Narahubung Resmi</span>
+                  <h4 class="font-fredoka text-lg font-bold text-[#1E293B]">Bunda Neli</h4>
+                  <p class="text-sm font-bold text-[#167D71]">+6281342705774</p>
+                </div>
+              </div>
+
+              <div class="mt-4 flex flex-col sm:flex-row gap-2">
+                <a
+                  href="https://wa.me/6281342705774?text=Halo%20Bunda%20Neli,%20saya%20ingin%20mendaftar%207%20Days%20Imuni%20Aksi%20Challenge"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex-1 inline-flex items-center justify-center gap-2 bg-[#167D71] hover:bg-[#11645a] text-white font-fredoka font-semibold text-sm px-4 py-3 rounded-xl shadow-sm transition-all"
+                >
+                  <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.978-1.418A9.955 9.955 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+                  </svg>
+                  <span>Chat WhatsApp</span>
+                </a>
+
+                <button
+                  type="button"
+                  onclick="copyTextToClipboard('+6281342705774', 'Nomor WhatsApp Bunda Neli (+6281342705774) disalin!')"
+                  class="inline-flex items-center justify-center gap-1.5 bg-white hover:bg-[#FDE368]/40 text-slate-700 font-fredoka font-semibold text-xs sm:text-sm px-3.5 py-3 rounded-xl border border-slate-200 transition-colors"
+                  title="Salin nomor WhatsApp Bunda Neli"
+                >
+                  <svg class="w-4 h-4 text-[#167D71]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.666 3.888A2.25 2.25 0 0 0 13.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 0 1-.75.75H9a.75.75 0 0 1-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 0 1-2.25 2.25H6.75A2.25 2.25 0 0 1 4.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 0 1 1.927-.184" />
+                  </svg>
+                  <span>Salin Nomor</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 9. FOOTER RESMI                                                       -->
+  <!-- ===================================================================== -->
+  <footer class="bg-[#167D71] text-white pt-12 pb-24 sm:pb-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/15 items-start">
+        
+        <!-- Brand & Logo -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="inline-flex items-center gap-3 bg-white px-4 py-2.5 rounded-2xl shadow-md">
+            <!-- Logo Gerakan Binar -->
+            <img
+              src="/assets/images/logo-gerakan-binar.webp" data-asset="binar"
+              alt="Logo Gerakan Binar"
+              class="h-11 sm:h-12 w-auto object-contain"
+              onerror="this.onerror=null;this.src='https://placehold.co/120x60/FFFFFF/1E293B?text=GERAKAN+BINAR';"
+            />
+            <span class="text-slate-300 font-bold">×</span>
+            <!-- Logo Imuni Aksi -->
+            <img
+              src="/assets/images/logo-imuni-aksi.webp" data-asset="imuni"
+              alt="Logo Imuni Aksi"
+              class="h-11 sm:h-12 w-auto object-contain"
+              onerror="this.onerror=null;this.src='https://placehold.co/120x60/FFFFFF/1E3A8A?text=Imuni+Aksi';"
+            />
+          </div>
+
+          <h3 class="font-fredoka text-xl font-bold text-[#FDE368]">
+            7 Days Imuni Aksi Challenge 2026
+          </h3>
+          <p class="text-sm text-white/85 leading-relaxed max-w-md">
+            Dari Keluarga Aman Menuju Lingkungan Bebas Bullying. Membangun keamanan emosional keluarga melalui mindful self-care dan pengelolaan emosi Bunda.
+          </p>
+        </div>
+
+        <!-- Instagram Resmi -->
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="font-fredoka text-base font-bold text-[#FDE368] uppercase tracking-wider">
+            Ikuti Instagram Resmi Kami
+          </h4>
+          <div class="flex flex-col gap-2.5">
+            <a
+              href="https://www.instagram.com/binar_bermainbelajar/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-3 bg-white/10 hover:bg-white/20 px-4 py-3 rounded-2xl transition-colors"
+            >
+              <span class="w-8 h-8 rounded-xl bg-gradient-to-tr from-[#FDE368] via-[#E5356B] to-[#6786D8] flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                </svg>
+              </span>
+              <span class="font-semibold text-sm">@Binar_bermainbelajar</span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/gerakanbinar/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-3 bg-white/10 hover:bg-white/20 px-4 py-3 rounded-2xl transition-colors"
+            >
+              <span class="w-8 h-8 rounded-xl bg-gradient-to-tr from-[#FDE368] via-[#E5356B] to-[#6786D8] flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                </svg>
+              </span>
+              <span class="font-semibold text-sm">@Gerakanbinar</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Pendaftaran & Narahubung -->
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="font-fredoka text-base font-bold text-[#FDE368] uppercase tracking-wider">
+            Pendaftaran &amp; Kontak
+          </h4>
+          <p class="text-sm text-white/90">
+            <strong>Narahubung:</strong><br/>
+            <a
+              href="https://wa.me/6281342705774?text=Halo%20Bunda%20Neli,%20saya%20ingin%20bertanya%20tentang%207%20Days%20Imuni%20Aksi%20Challenge"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-[#FDE368] hover:text-[#FDE368] font-semibold"
+            >
+              Bunda Neli (+6281342705774)
+            </a>
+          </p>
+          <p class="text-sm text-white/90">
+            <strong>Link Pendaftaran:</strong><br/>
+            <a
+              href="https://bit.ly/7daysimuniaksi"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-[#FDE368] hover:text-[#FDE368] font-semibold break-all"
+            >
+              https://bit.ly/7daysimuniaksi
+            </a>
+          </p>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/75 text-center sm:text-left">
+        <p>© 2026 Gerakan Binar &amp; Imuni Aksi. Hak Cipta Dilindungi.</p>
+        <p>Periode Challenge: 30 November – 6 Desember 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL LIGHTBOX GAMBAR (FLYER EXPERT & JOURNAL IMUNI AKSI)             -->
+  <!-- ===================================================================== -->
+  <div
+    id="imageLightboxModal"
+    class="fixed inset-0 z-50 hidden bg-slate-900/80 backdrop-blur-sm p-4 sm:p-6 flex items-center justify-center"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxCaption"
+    onclick="handleLightboxBackdropClick(event)"
+  >
+    <div class="relative bg-white rounded-3xl max-w-2xl w-full max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border-2 border-[#FDE368]">
+      <!-- Header Lightbox -->
+      <div class="flex items-center justify-between gap-3 px-5 py-3.5 bg-[#FAF6EE] border-b border-slate-200">
+        <p id="lightboxCaption" class="font-fredoka font-bold text-sm sm:text-base text-[#167D71] truncate">
+          Pratinjau Gambar
+        </p>
+        <button
+          type="button"
+          onclick="closeImageLightbox()"
+          class="w-9 h-9 rounded-xl bg-white hover:bg-[#E5356B] text-slate-700 hover:text-white border border-slate-200 flex items-center justify-center transition-colors shrink-0"
+          aria-label="Tutup Pratinjau Gambar"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Konten Gambar -->
+      <div class="p-4 sm:p-6 overflow-y-auto flex items-center justify-center bg-slate-50">
+        <img
+          id="lightboxImage"
+          src=""
+          alt="Pratinjau Dokumen Program"
+          class="max-h-[75vh] w-auto rounded-2xl shadow-md object-contain"
+        />
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- TOAST NOTIFICATION (PENGGANTI ALERT UNTUK SALIN TEKS)                 -->
+  <!-- ===================================================================== -->
+  <div
+    id="toastNotification"
+    class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-[#1E293B] text-white font-fredoka text-sm px-5 py-3 rounded-2xl shadow-xl opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2"
+    role="status"
+    aria-live="polite"
+  >
+    <span class="w-2.5 h-2.5 rounded-full bg-[#FDE368]"></span>
+    <span id="toastMessage">Berhasil disalin!</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT INTERAKTIF: DATA KURIKULUM 7 HARI, TABS, & CLIPBOARD       -->
+  <!-- ===================================================================== -->
+  <script src="/js/assets.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

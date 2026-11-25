@@ -1,0 +1,16 @@
+{
+  "name": "7-days-imuni-aksi-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page 7 Days Imuni Aksi Challenge served with Node.js and Express.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
